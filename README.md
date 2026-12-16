@@ -17,6 +17,14 @@ I design and ship AI systems end to end: retrieval-grounded and agentic LLM appl
 
 ---
 
+### Live apps
+
+| App | What it does |
+|---|---|
+| [SaveBirds.app](https://savebirds.app/) | Turns ecologists' raw bird-survey data into analysis-ready datasets in about a minute instead of about 90 days |
+
+---
+
 ### Featured work
 
 | Project | What it shows | Stack |
