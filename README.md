@@ -18,15 +18,15 @@ Ph.D. in Data Science. I build AI systems end to end and test where they fail: r
 
 ### Live apps
 
-| App | Try it to see |
-|:---|:---|
-| [**SaveBirds.app**](https://savebirds.app/) | Raw bird-survey data turned into analysis-ready datasets |
-| [**CiteRAG**](https://citerag-psi.vercel.app) | Answers with citations, or says the documents don't support one |
-| [**GraphRAG vs Vector RAG**](https://graphrag-vs-vectorrag.vercel.app) | What vector, graph and hybrid retrieval each hand to a language model |
-| [**DocExtract**](https://docextract-eosin.vercel.app) | Fields extracted from fictional drug labels, with human review |
-| [**ClinicalTrials MCP agent**](https://clinicaltrials-mcp.vercel.app) | An agent that searches ClinicalTrials.gov through MCP tools and cites each trial |
-| [**Digital pathology scores**](https://digital-pathology-score.vercel.app) | Where computer scores of tumor slides go wrong (research demos): [Ki-67](https://digital-pathology-ki67.vercel.app) · [HER2](https://digital-pathology-her2.vercel.app) · [PD-L1](https://digital-pathology-pdl1.vercel.app) · [TROP2](https://digital-pathology-trop2.vercel.app) · [Image QC](https://digital-pathology-image-qc.vercel.app) · [Immune cells](https://digital-pathology-til.vercel.app) · [Reader agreement](https://digital-pathology-reader-agreement.vercel.app) · [Slide heatmap](https://digital-pathology-slide-heatmap.vercel.app) |
-| [**Text-audio alignment**](https://text-audio-alignment.vercel.app) | Word-level timestamps and subtitle export on a sample clip |
+| App | Try it to see | Code |
+|:---|:---|:---|
+| [**SaveBirds.app**](https://savebirds.app/) | Raw bird-survey data turned into analysis-ready datasets | private |
+| [**CiteRAG**](https://citerag-psi.vercel.app) | Answers with citations, or says the documents don't support one | [code](https://github.com/0-mostafa-rezaee-0/CiteRAG) |
+| [**GraphRAG vs Vector RAG**](https://graphrag-vs-vectorrag.vercel.app) | What vector, graph and hybrid retrieval each hand to a language model | [code](https://github.com/0-mostafa-rezaee-0/GraphRAG-vs-VectorRAG) |
+| [**DocExtract**](https://docextract-eosin.vercel.app) | Fields extracted from fictional drug labels, with human review | [code](https://github.com/0-mostafa-rezaee-0/DocExtract) |
+| [**ClinicalTrials MCP agent**](https://clinicaltrials-mcp.vercel.app) | An agent that searches ClinicalTrials.gov through MCP tools and cites each trial | [code](https://github.com/0-mostafa-rezaee-0/ClinicalTrials-MCP) |
+| [**Digital pathology scores**](https://digital-pathology-score.vercel.app) | Where computer scores of tumor slides go wrong (research demos): [Ki-67](https://digital-pathology-ki67.vercel.app) · [HER2](https://digital-pathology-her2.vercel.app) · [PD-L1](https://digital-pathology-pdl1.vercel.app) · [TROP2](https://digital-pathology-trop2.vercel.app) · [Image QC](https://digital-pathology-image-qc.vercel.app) · [Immune cells](https://digital-pathology-til.vercel.app) · [Reader agreement](https://digital-pathology-reader-agreement.vercel.app) · [Slide heatmap](https://digital-pathology-slide-heatmap.vercel.app) | [code](https://github.com/stars/0-mostafa-rezaee-0/lists/digital-pathology-scores) |
+| [**Text-audio alignment**](https://text-audio-alignment.vercel.app) | Word-level timestamps and subtitle export on a sample clip | [code](https://github.com/0-mostafa-rezaee-0/text-audio-alignment) |
 
 ---
 
@@ -34,8 +34,9 @@ Ph.D. in Data Science. I build AI systems end to end and test where they fail: r
 
 | Area | What you'll find | Start here |
 |:---|:---|:---|
+| [**Agentic AI & RAG**](https://github.com/stars/0-mostafa-rezaee-0/lists/agentic-ai-rag) | Agents, MCP tools, retrieval and prompt regression tests | [CiteRAG](https://github.com/0-mostafa-rezaee-0/CiteRAG) |
+| [**Digital Pathology Scores**](https://github.com/stars/0-mostafa-rezaee-0/lists/digital-pathology-scores) | Computer scores of tumor slides and where they go wrong (research demos) | [Ki-67 score](https://github.com/0-mostafa-rezaee-0/digital-pathology-ki67) |
 | [**LLMs & AI Engineering**](https://github.com/stars/0-mostafa-rezaee-0/lists/ai-engineering) | LLM inference at scale, deep learning, AI applications | [Batch LLM inference](https://github.com/0-mostafa-rezaee-0/Batch_LLM_Inference_with_Ray_Data_LLM) |
-| **RAG & LLM evaluation** | Vector search, RAG pipelines, prompt regression tests | [Vector databases to RAG](https://github.com/0-mostafa-rezaee-0/vector-databases-to-RAG) |
 | [**Research with code**](https://github.com/stars/0-mostafa-rezaee-0/lists/research-publications) | Code behind medical-imaging and optics research | [Generative AI for X-rays](https://github.com/0-mostafa-rezaee-0/GenAI_Image_Tutorial) |
 | [**ML Engineering**](https://github.com/stars/0-mostafa-rezaee-0/lists/ml-engineering) | Models served in production style: APIs, databases, Docker | [ML API with PostgreSQL](https://github.com/0-mostafa-rezaee-0/ML_API_with_PostgreSQL_Integration) |
 | [**A/B Testing**](https://github.com/stars/0-mostafa-rezaee-0/lists/a-b-testing) · [**Causal Inference**](https://github.com/stars/0-mostafa-rezaee-0/lists/causal-inference) | Experiment design, simulation, statistical tests | [A/B testing starter](https://github.com/0-mostafa-rezaee-0/AB-Testing_Causal-Inference-Starter) |
